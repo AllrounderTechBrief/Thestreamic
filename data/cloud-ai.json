@@ -1,5 +1,53 @@
 [
   {
+    "title": "Bitpress Makes Applications Available Via SDVI Rally",
+    "link": "https://www.tvtechnology.com/infrastructure/cloud/bitpress-makes-applications-available-via-sdvi-rally",
+    "source": "TV Technology",
+    "image": "https://cdn.mos.cms.futurecdn.net/fQ28CdFBXUqQF8FFU4ZTWH-1920-80.jpg"
+  },
+  {
+    "title": "Open Broadcast Systems Introduces C-200 Ultra HEVC Encoder",
+    "link": "https://www.tvtechnology.com/production/remote-production/open-broadcast-systems-introduces-c-200-ultra-hevc-encoder",
+    "source": "TV Technology",
+    "image": "https://cdn.mos.cms.futurecdn.net/ybNYfyS8Pvz6pLcB7ioJKY-1920-80.jpg"
+  },
+  {
+    "title": "Fubo Launches on PlayStation 4 and 5",
+    "link": "https://www.tvtechnology.com/platform/streaming/fubo-launches-on-playstation-4-and-5",
+    "source": "TV Technology",
+    "image": "https://cdn.mos.cms.futurecdn.net/fNTHeJKHrS9aBFFKt4cbm5-1920-80.png"
+  },
+  {
+    "title": "Parks: Monthly Pay TV Spend Drops 17% Since 2022",
+    "link": "https://www.tvtechnology.com/platform/streaming/parks-monthly-pay-tv-spend-drops-17-percent-since-2022",
+    "source": "TV Technology",
+    "image": "https://cdn.mos.cms.futurecdn.net/vvwNMVBEiseGvA95eKqDsN-1920-80.jpg"
+  },
+  {
+    "title": "Conservative Advocates Urge FCC to Clear Way for 3.0 Transition",
+    "link": "https://www.tvtechnology.com/regulatory-legal/fcc/conservative-advocates-urge-fcc-to-clear-way-for-3-0-transition",
+    "source": "TV Technology",
+    "image": "https://cdn.mos.cms.futurecdn.net/CgUf7BxY69ataQSeaHz2pW-1920-80.jpg"
+  },
+  {
+    "title": "Cox Media Group Names Tom Cox President and CEO",
+    "link": "https://www.tvtechnology.com/business/people/cox-media-group-names-tom-cox-president-and-ceo",
+    "source": "TV Technology",
+    "image": "https://cdn.mos.cms.futurecdn.net/3jBgQbqG9YCsFPKirdYX2c-1920-80.jpg"
+  },
+  {
+    "title": "C-SPAN Receives $4.8 Million Lilly Endowment Grant",
+    "link": "https://www.tvtechnology.com/business/c-span-receives-usd4-8-million-lilly-endowment-grant",
+    "source": "TV Technology",
+    "image": "https://cdn.mos.cms.futurecdn.net/8em4bRwZQDHk93Zv6d6PsM-1920-80.jpg"
+  },
+  {
+    "title": "Stagetec Releases Version 1.1 Firmware for AXIO Stagebox",
+    "link": "https://www.tvtechnology.com/infrastructure/ip-networking/stagetec-releases-version-1-1-firmware-for-axio-stagebox",
+    "source": "TV Technology",
+    "image": "https://cdn.mos.cms.futurecdn.net/dS9ZfgSJUWozmymvtajEqV-1920-80.png"
+  },
+  {
     "title": "NAB Urges Changes to FCC’s Broadcast Ownership Rule Proposal",
     "link": "https://www.tvtechnology.com/regulatory-legal/fcc/nab-urges-changes-to-fccs-ownership-rule-proposal",
     "source": "TV Technology",
@@ -250,54 +298,6 @@
     "link": "https://www.tvtechnology.com/production/sony-unveils-three-new-4k-pro-bravia-displays",
     "source": "TV Technology",
     "image": "https://cdn.mos.cms.futurecdn.net/HSPTKSmBwLPQhxazocbMkk-1920-80.jpg"
-  },
-  {
-    "title": "Spanish University Master Class Offers Hands-On Use of LiveU EcoSystem",
-    "link": "https://www.tvtechnology.com/production/spanish-university-master-class-offers-hands-on-use-of-liveu-ecosystem",
-    "source": "TV Technology",
-    "image": "https://cdn.mos.cms.futurecdn.net/uK32KxFsRfJrc22fwPRYPj-1920-80.jpg"
-  },
-  {
-    "title": "White Paper Details the Critical Role Affordable Converters Play in the Success of ATSC 3.0",
-    "link": "https://www.tvtechnology.com/platform/broadcast/dtvkit-affordable-converters-key-to-atsc-3-0-adoption",
-    "source": "TV Technology",
-    "image": "https://cdn.mos.cms.futurecdn.net/CgUf7BxY69ataQSeaHz2pW-1920-80.jpg"
-  },
-  {
-    "title": "ESPN, Disney Unveil Super Bowl Plans",
-    "link": "https://www.tvtechnology.com/production/sports-production/espn-disney-unveil-super-bowl-lxi-plans",
-    "source": "TV Technology",
-    "image": "https://cdn.mos.cms.futurecdn.net/wT4XxPeWUniTPAhaEuncnY-1920-80.jpg"
-  },
-  {
-    "title": "Riedel, ARRI Announce New Leadership for Americas",
-    "link": "https://www.tvtechnology.com/business/people/riedel-arri-announce-new-leadership-for-americas",
-    "source": "TV Technology",
-    "image": "https://cdn.mos.cms.futurecdn.net/6V2iUVTwfZtZJCuoKQHozM-1920-80.jpg"
-  },
-  {
-    "title": "Geronimo Creek Adopts Pliant’s MicroCom XR Wireless Intercom",
-    "link": "https://www.tvtechnology.com/production/remote-production/geronimo-creek-adopts-pliants-microcom-xr-wireless-intercom",
-    "source": "TV Technology",
-    "image": "https://cdn.mos.cms.futurecdn.net/dKLETRbqytbRhy982oRgkG-1920-80.jpg"
-  },
-  {
-    "title": "BMG Completes Live Replay Upgrade",
-    "link": "https://www.tvtechnology.com/production/live-production/bmg-completes-live-replay-upgrade",
-    "source": "TV Technology",
-    "image": "https://cdn.mos.cms.futurecdn.net/BBho2SL5XiSGXmfrb3tZEf-1920-80.png"
-  },
-  {
-    "title": "QuickLink Introduces Two All-in-One Production Platforms",
-    "link": "https://www.tvtechnology.com/production/quicklink-introduces-2-all-in-one-production-platforms",
-    "source": "TV Technology",
-    "image": "https://cdn.mos.cms.futurecdn.net/qj5XZq9S2rTFNcR96shZoC-1920-80.jpg"
-  },
-  {
-    "title": "Courtney Gross Joins Television Academy Foundation as Senior Director, Development",
-    "link": "https://www.tvtechnology.com/business/people/courtney-gross-joins-television-academy-foundation-as-senior-director-development",
-    "source": "TV Technology",
-    "image": "https://cdn.mos.cms.futurecdn.net/NVPL8ao2fcVWphhgjBQ7M7-1920-80.jpg"
   },
   {
     "title": "B+C Hall of Fame Honors the Class of 2025",
