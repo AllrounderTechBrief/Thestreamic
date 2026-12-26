@@ -171,7 +171,7 @@ Update the email in:
 - `contact.html` (contact form)
 - All legal pages (privacy.html, terms.html, etc.)
 
-Current email: `itabmum@gmail.com`
+Current email: `feedback@thestreamic.in`
 
 ## 📝 Content Sources
 
@@ -203,7 +203,7 @@ Website code and design © 2026 The Streamic. All aggregated content belongs to 
 
 ## 🤝 Contributing
 
-Created by Prerak Mehta. For feedback or collaboration: itabmum@gmail.com
+Created by Prerak Mehta. For feedback or collaboration: feedback@thestreamic.in
 
 ---
 
